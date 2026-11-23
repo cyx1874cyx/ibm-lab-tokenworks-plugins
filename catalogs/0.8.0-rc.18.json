@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "plugins": {
+    "literature": {
+      "package": "@ibm-lab/literature",
+      "version": "0.2.1",
+      "sources": [
+        {
+          "id": "ustc",
+          "url": "https://git.ustc.edu.cn/qbdeng2025/ibm-lab-tokenworks-plugins/-/releases/v0.8.0-rc.18-tokenworks/downloads/ibm-lab-literature-0.2.1.tgz"
+        },
+        {
+          "id": "github",
+          "url": "https://github.com/cyx1874cyx/ibm-lab-tokenworks-plugins/releases/download/v0.8.0-rc.18-tokenworks/ibm-lab-literature-0.2.1.tgz"
+        }
+      ]
+    }
+  }
+}
