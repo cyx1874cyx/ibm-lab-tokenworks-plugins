@@ -1,3 +1,13 @@
+# v0.8.0-rc.28-tokenworks
+
+## 0.8.0-rc.28 云端打包与双端发布
+
+母插件与文献子包本次仅递增版本号，运行时代码与 0.8.0-rc.27 / 0.2.7 相同；本版用于验证 tag 触发的云端打包与科大 GitLab、GitHub 双端发布链路。
+
+- 两个包在 Windows Server 2025 + Node 24 的 CI 中完成依赖安装、构建一致性检查、测试与打包，本机不再生成发布产物。
+- 发布工作流依据本节与该 tag 生成更新目录、`SHA256SUMS.txt` 与 Release 正文，并把产物同步上传科大 GitLab 与 GitHub。
+- 产物大小与 SHA-256 以发布页 `SHA256SUMS.txt` 为准。
+
 # v0.8.0-rc.27-tokenworks
 
 安装母包 `dsh-lab-agent-0.8.0-rc.27` 并重启词元工坊。本次修复 Windows 上打开正文 PDF 时保存课题数据失败（lab_tasks.json 原子替换被临时占用）与并发会话绑定覆盖问题。文献子包更新至 0.2.7，浏览器捕获扩展仍为 `ibm-literature-capture-edge-0.11.0.zip`。已安装 rc.26 或更早版本的用户在「诊断与更新」中检查更新即可升级，失败会回滚到 rc.26。
