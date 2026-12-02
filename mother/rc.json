@@ -2,29 +2,29 @@
   "schema": 1,
   "channel": "rc",
   "package": "dsh-lab-agent",
-  "version": "0.8.0-rc.29",
-  "publishedAt": "2026-12-02T05:46:21.282Z",
+  "version": "0.8.0-rc.30",
+  "publishedAt": "2026-12-02T07:24:01.433Z",
   "host": {
     "min": "0.2.0-rc.1"
   },
   "mandatory": false,
-  "rollbackTo": "0.8.0-rc.28",
-  "notes": "母插件与文献阅读子插件新增两段式聚光灯新手指引，帮助初次进入科研模式的用户快速掌握课题空间、科研工具与双栏文献阅读器。",
+  "rollbackTo": "0.8.0-rc.29",
+  "notes": "修复右侧引导栏弹出时「文献阅读」页头按钮下跳的问题，并扩充细化文献阅读子插件的新手指引步骤与功能说明。",
   "modes": {
     "profile": {
       "package": "dsh-lab-agent",
       "artifacts": [
         {
           "id": "ustc",
-          "url": "https://git.ustc.edu.cn/api/v4/projects/10060/packages/generic/ibm-lab-tokenworks-plugins/0.8.0-rc.29/dsh-lab-agent-0.8.0-rc.29.tgz",
-          "size": 229991400,
-          "sha256": "056250a3b73d19a1cb3f8b6ebe4292c7aa3def2bcba572b9cfecd6d0a28f4f38"
+          "url": "https://git.ustc.edu.cn/api/v4/projects/10060/packages/generic/ibm-lab-tokenworks-plugins/0.8.0-rc.30/dsh-lab-agent-0.8.0-rc.30.tgz",
+          "size": 229991379,
+          "sha256": "901a3acfca0413c7702bdc8802b89b437c4162cc28be532fad33a15fd69f66f2"
         },
         {
           "id": "github",
-          "url": "https://github.com/cyx1874cyx/ibm-lab-tokenworks-plugins/releases/download/v0.8.0-rc.29-tokenworks/dsh-lab-agent-0.8.0-rc.29.tgz",
-          "size": 229991400,
-          "sha256": "056250a3b73d19a1cb3f8b6ebe4292c7aa3def2bcba572b9cfecd6d0a28f4f38"
+          "url": "https://github.com/cyx1874cyx/ibm-lab-tokenworks-plugins/releases/download/v0.8.0-rc.30-tokenworks/dsh-lab-agent-0.8.0-rc.30.tgz",
+          "size": 229991379,
+          "sha256": "901a3acfca0413c7702bdc8802b89b437c4162cc28be532fad33a15fd69f66f2"
         }
       ]
     }
@@ -34,13 +34,13 @@
     "artifacts": [
       {
         "id": "ustc",
-        "url": "https://git.ustc.edu.cn/api/v4/projects/10060/packages/generic/ibm-lab-tokenworks-plugins/0.8.0-rc.29/ibm-literature-capture-edge-0.11.0.zip",
+        "url": "https://git.ustc.edu.cn/api/v4/projects/10060/packages/generic/ibm-lab-tokenworks-plugins/0.8.0-rc.30/ibm-literature-capture-edge-0.11.0.zip",
         "size": 43909,
         "sha256": "8eaf14754d4a8dc78198a81b983f7385456114eed4acd525032b1326a2e2496c"
       },
       {
         "id": "github",
-        "url": "https://github.com/cyx1874cyx/ibm-lab-tokenworks-plugins/releases/download/v0.8.0-rc.29-tokenworks/ibm-literature-capture-edge-0.11.0.zip",
+        "url": "https://github.com/cyx1874cyx/ibm-lab-tokenworks-plugins/releases/download/v0.8.0-rc.30-tokenworks/ibm-literature-capture-edge-0.11.0.zip",
         "size": 43909,
         "sha256": "8eaf14754d4a8dc78198a81b983f7385456114eed4acd525032b1326a2e2496c"
       }
