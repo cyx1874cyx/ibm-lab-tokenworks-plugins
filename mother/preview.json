@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "channel": "preview",
+  "package": "dsh-lab-agent",
+  "version": "0.8.0-preview.1",
+  "publishedAt": "2026-12-02T14:21:45.765Z",
+  "host": {
+    "min": "0.2.0-rc.1"
+  },
+  "mandatory": false,
+  "rollbackTo": "0.8.0-rc.30",
+  "baseRc": "0.8.0-rc.30",
+  "notes": "首个 Preview 通道预览版：母插件正式启用 RC / Preview 双通道并行更新与子插件解耦架构，新增默认项目空间与文献工作流范例条目，并将文献阅读新手指引拆分为精读、检索、综述独立阶段。",
+  "modes": {
+    "profile": {
+      "package": "dsh-lab-agent",
+      "artifacts": [
+        {
+          "id": "ustc",
+          "url": "https://git.ustc.edu.cn/api/v4/projects/10060/packages/generic/ibm-lab-tokenworks-plugins/0.8.0-preview.1/dsh-lab-agent-0.8.0-preview.1.tgz",
+          "size": 230001628,
+          "sha256": "f9af204dcbb4977eca19212df8b048af87c479e67fd3a1c9c2a15025ce71d989"
+        },
+        {
+          "id": "github",
+          "url": "https://github.com/cyx1874cyx/ibm-lab-tokenworks-plugins/releases/download/v0.8.0-preview.1-tokenworks/dsh-lab-agent-0.8.0-preview.1.tgz",
+          "size": 230001628,
+          "sha256": "f9af204dcbb4977eca19212df8b048af87c479e67fd3a1c9c2a15025ce71d989"
+        }
+      ]
+    }
+  },
+  "extension": {
+    "version": "0.11.0",
+    "artifacts": [
+      {
+        "id": "ustc",
+        "url": "https://git.ustc.edu.cn/api/v4/projects/10060/packages/generic/ibm-lab-tokenworks-plugins/0.8.0-preview.1/ibm-literature-capture-edge-0.11.0.zip",
+        "size": 43909,
+        "sha256": "8eaf14754d4a8dc78198a81b983f7385456114eed4acd525032b1326a2e2496c"
+      },
+      {
+        "id": "github",
+        "url": "https://github.com/cyx1874cyx/ibm-lab-tokenworks-plugins/releases/download/v0.8.0-preview.1-tokenworks/ibm-literature-capture-edge-0.11.0.zip",
+        "size": 43909,
+        "sha256": "8eaf14754d4a8dc78198a81b983f7385456114eed4acd525032b1326a2e2496c"
+      }
+    ]
+  }
+}
