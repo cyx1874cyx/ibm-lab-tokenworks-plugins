@@ -1,3 +1,9 @@
+# reagents-v0.2.1-tokenworks
+
+## reagents-0.2.1 库存语义修复
+
+试剂管理子插件 `@ibm-lab/reagents` 独立更新至 0.2.1，包含 Codex 复审 #38 的 4 个库存语义修复：数量列中的数字不再被当作“用完”标记；数量与完成标记同值时保留布尔语义；已用完列的 0 不再被解析为零库存；规格/型号列不再被误判为库存余量。客户端与实验室云端服务端语义保持同步，并补充 Node 与 Python 回归测试。
+
 # reagents-v0.2.0-tokenworks
 
 ## @ibm-lab/reagents 0.2.0
