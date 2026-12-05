@@ -1,3 +1,9 @@
+# reagents-v0.2.0-tokenworks
+
+## @ibm-lab/reagents 0.2.0
+
+试剂管理子插件 @ibm-lab/reagents 独立更新至 0.2.0。
+
 # v0.8.0-preview.1-tokenworks
 
 ## 0.8.0-preview.1 双通道并行更新、默认项目空间与分标签页指引（文献 0.2.11）
