@@ -17,15 +17,15 @@
     },
     "reagents": {
       "package": "@ibm-lab/reagents",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "sources": [
         {
           "id": "ustc",
-          "url": "https://git.ustc.edu.cn/api/v4/projects/10060/packages/generic/ibm-lab-tokenworks-plugins/reagents-0.2.0/ibm-lab-reagents-0.2.0.tgz"
+          "url": "https://git.ustc.edu.cn/api/v4/projects/10060/packages/generic/ibm-lab-tokenworks-plugins/reagents-0.2.1/ibm-lab-reagents-0.2.1.tgz"
         },
         {
           "id": "github",
-          "url": "https://github.com/cyx1874cyx/ibm-lab-tokenworks-plugins/releases/download/reagents-v0.2.0-tokenworks/ibm-lab-reagents-0.2.0.tgz"
+          "url": "https://github.com/cyx1874cyx/ibm-lab-tokenworks-plugins/releases/download/reagents-v0.2.1-tokenworks/ibm-lab-reagents-0.2.1.tgz"
         }
       ]
     }
