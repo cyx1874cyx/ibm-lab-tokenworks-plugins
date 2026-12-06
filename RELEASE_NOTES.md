@@ -1,3 +1,9 @@
+# v0.10.0-preview.3-tokenworks
+
+## 0.10.0-preview.3 Preview 预览更新
+
+母插件 Preview 预览通道更新至 0.10.0-preview.3。
+
 # reagents-v0.2.1-tokenworks
 
 ## reagents-0.2.1 库存语义修复
