@@ -1,3 +1,12 @@
+# literature-v0.3.4-tokenworks
+
+## literature-0.3.4 修复文献面板加载报错
+
+文献阅读子插件 `@ibm-lab/literature` 热修复更新至 `0.3.4`，修复 `0.3.3` 中弹窗 `Escape` 监听提前引用 `linkOpen` / `templatesOpen` 导致进入科研工作台时报 `Cannot access 'linkOpen' before initialization` 的问题。
+
+- 将统一弹窗 `Escape` 关闭监听移至 `linkOpen` 与 `templatesOpen` 状态声明之后，并移除重复的模板弹窗 `Escape` 监听。
+- 安装：在课题概览的「文献阅读」卡片直接点击更新即可，无需重新下载母包。
+
 # v0.10.0-rc.2-tokenworks
 
 ## 0.10.0-rc.2 实机安装修复版（文献 0.3.3 / 试剂 0.2.2 / 核磁 0.1.2 / 绘图 0.1.2）
