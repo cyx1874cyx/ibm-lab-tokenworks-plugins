@@ -1,3 +1,15 @@
+# literature-v0.3.5-tokenworks
+
+## literature-0.3.5 文献翻译全链路加固（长路径 / 改名 / 续传游标 / 竖排 OCR）
+
+文献阅读子插件 `@ibm-lab/literature` 独立更新至 `0.3.5`，针对实机全文翻译测试暴露的四类问题完成全链路加固与提速：
+
+- **Windows 260 字符长路径支持**：`reader_source.py` 在 Windows 下自动启用 `\\?\` 扩展路径（无需管理员修改 `LongPathsEnabled`），RapidOCR 改为传入内存 BGR 数组以兼容长路径与中文路径；新建翻译目录从 `translations/translation-<36位UUID>` 缩短为 `t/<12位hex>`，减少 47 个字符。
+- **修复 `set_entry_naming` 改名残留旧标题尾巴**：优先匹配完整 `oldStem`，仅对 `${oldSi} SI` 走 SI 缩短前缀改名，避免超 90 字符条目改名时正文 PDF 尾部残留旧标题片段。
+- **续传游标与批量读写提速**：`lab_reader_translation_prepare` 新增 `cursor` / `nextCursor`，避免续传时连续相同参数触发重复调用警告；单次提取时间片提至 45s，默认读取批量从 8 提至 16（受 5000 字符上限保护），显著减少多图文献的读写轮次。
+- **修复竖排 Y 轴标签 OCR 倒置乱码与告警去重**：将竖排 OCR 旋转方向修正为顺时针 90°（`k=-1`）及对应坐标映射，消除 `(uu) oz)S` / `eujes +` / `(6)yBam` 等倒立乱码，并对 `pdfWarnings` 保序去重。
+- 安装：在课题概览或左侧「+ 添加可选功能」中直接将「文献阅读」更新至 `0.3.5` 即可，无需重新下载母包。
+
 # literature-v0.3.4-tokenworks
 
 ## literature-0.3.4 修复文献面板加载报错
