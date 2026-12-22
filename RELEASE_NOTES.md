@@ -1,3 +1,12 @@
+# v0.10.0-preview.14-tokenworks
+
+## 0.10.0-preview.14 自动剔除全空行与第二步 Agent 数据清洗筛选（绘图 0.1.22）
+
+母插件 `0.10.0-preview.14` 与科研绘图 `0.1.22` 联合发布。请先更新母插件并重启词元工坊，再在课题概览更新科研绘图。
+
+- **修复 Excel 表尾空行导致的 Origin 缺失值校验报错**：数据提取器默认自动剔除整行全空（含合并空行与仅空白字符）的噪声行，保留有效行内的真实局部缺失值，彻底解决导入带表尾空行的 Excel 时出现「Origin 导入改变了缺失值数量」的问题。
+- **第二步 Agent 声明式数据清洗与筛选**：`extraction` 新增 `dropEmptyRows`、`dropFooterRows`（剔除底部备注/汇总行）、`keepRowsWhereNotEmpty`（按关键列非空筛选）和 `coerceNumericCols`（自动清洗 `NA/N/A/ND/-/--/%` 等符号并转数值），第二步引导 Agent 可直接修复并筛选原始表格数据后再交给 Origin 渲染。
+
 # v0.10.0-preview.13-tokenworks
 
 ## 0.10.0-preview.13 修复 Excel/CSV 多行表头换行符误清空数据表
