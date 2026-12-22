@@ -1,3 +1,11 @@
+# v0.10.0-preview.11-tokenworks
+
+## 0.10.0-preview.11 修复母包绘图记录 Schema 兼容（openFrame / yErrCols / guided）
+
+母插件 `0.10.0-preview.11` 热修复发布（兼容现有科研绘图子插件 `0.1.20`，子插件无需重新升级）。请更新母插件并重启词元工坊。
+
+- **修复科研绘图记录加载校验报错**：同步母包 `plotSpecSchema` 与 `plotWorkflowSchema`，补齐科研绘图子插件写入的 `openFrame`、`yErrCols`、`guided` 字段以及 `headerRow <= 200` 上限，解决更新至 `0.10.0-preview.10` + 绘图 `0.1.20` 后打开已保存绘图条目时出现 `Unrecognized keys: "openFrame", "yErrCols"` 的问题。
+
 # v0.10.0-preview.10-tokenworks
 
 ## 0.10.0-preview.10 科研绘图原生误差棒修复与微调面板误差列支持（绘图 0.1.20）
