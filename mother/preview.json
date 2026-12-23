@@ -2,30 +2,30 @@
   "schema": 1,
   "channel": "preview",
   "package": "dsh-lab-agent",
-  "version": "0.10.0-preview.15",
-  "publishedAt": "2026-12-22T16:46:47.529Z",
+  "version": "0.10.0-preview.16",
+  "publishedAt": "2026-12-23T10:13:37.569Z",
   "host": {
     "min": "0.2.0-rc.1"
   },
   "mandatory": false,
-  "rollbackTo": "0.10.0-preview.14",
+  "rollbackTo": "0.10.0-preview.15",
   "baseRc": "0.10.0-rc.2",
-  "notes": "母插件 `0.10.0-preview.15` 与科研绘图 `0.1.23` 联合发布。请先更新母插件并重启词元工坊，再在课题概览更新科研绘图。",
+  "notes": "母插件 `0.10.0-preview.16` 与科研绘图 `0.1.24` 联合发布。请先更新母插件并重启词元工坊，再在课题概览更新科研绘图。**自本版本起，科研绘图已彻底解耦，后续绘图功能与 Origin 脚本更新均只需单独更新子插件，无需再更新母包。**",
   "modes": {
     "profile": {
       "package": "dsh-lab-agent",
       "artifacts": [
         {
           "id": "ustc",
-          "url": "https://git.ustc.edu.cn/api/v4/projects/10060/packages/generic/ibm-lab-tokenworks-plugins/0.10.0-preview.15/dsh-lab-agent-0.10.0-preview.15.tgz",
-          "size": 229852225,
-          "sha256": "7ddfabceca736657d2ca199f9e98caabd643d3755e6a2338982a91a7be6d8a7c"
+          "url": "https://git.ustc.edu.cn/api/v4/projects/10060/packages/generic/ibm-lab-tokenworks-plugins/0.10.0-preview.16/dsh-lab-agent-0.10.0-preview.16.tgz",
+          "size": 229853085,
+          "sha256": "46973ab66e1eb52445cdea9be2c1f652b7f1af4786b482fa7b5ff2580796ed57"
         },
         {
           "id": "github",
-          "url": "https://github.com/cyx1874cyx/ibm-lab-tokenworks-plugins/releases/download/v0.10.0-preview.15-tokenworks/dsh-lab-agent-0.10.0-preview.15.tgz",
-          "size": 229852225,
-          "sha256": "7ddfabceca736657d2ca199f9e98caabd643d3755e6a2338982a91a7be6d8a7c"
+          "url": "https://github.com/cyx1874cyx/ibm-lab-tokenworks-plugins/releases/download/v0.10.0-preview.16-tokenworks/dsh-lab-agent-0.10.0-preview.16.tgz",
+          "size": 229853085,
+          "sha256": "46973ab66e1eb52445cdea9be2c1f652b7f1af4786b482fa7b5ff2580796ed57"
         }
       ]
     }
@@ -35,13 +35,13 @@
     "artifacts": [
       {
         "id": "ustc",
-        "url": "https://git.ustc.edu.cn/api/v4/projects/10060/packages/generic/ibm-lab-tokenworks-plugins/0.10.0-preview.15/ibm-literature-capture-edge-0.12.0.zip",
+        "url": "https://git.ustc.edu.cn/api/v4/projects/10060/packages/generic/ibm-lab-tokenworks-plugins/0.10.0-preview.16/ibm-literature-capture-edge-0.12.0.zip",
         "size": 45319,
         "sha256": "bdb8b24476983f0185a72616022a9c76e2ed216b564b09ba1202eee6940dc6d0"
       },
       {
         "id": "github",
-        "url": "https://github.com/cyx1874cyx/ibm-lab-tokenworks-plugins/releases/download/v0.10.0-preview.15-tokenworks/ibm-literature-capture-edge-0.12.0.zip",
+        "url": "https://github.com/cyx1874cyx/ibm-lab-tokenworks-plugins/releases/download/v0.10.0-preview.16-tokenworks/ibm-literature-capture-edge-0.12.0.zip",
         "size": 45319,
         "sha256": "bdb8b24476983f0185a72616022a9c76e2ed216b564b09ba1202eee6940dc6d0"
       }
