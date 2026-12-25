@@ -3,49 +3,61 @@
   "plugins": {
     "literature": {
       "package": "@ibm-lab/literature",
-      "version": "0.3.7",
+      "version": "0.3.8",
+      "mother": {
+        "min": "0.10.0-preview.1",
+        "max": "0.11.0-0"
+      },
       "sources": [
         {
           "id": "ustc",
-          "url": "https://git.ustc.edu.cn/api/v4/projects/10060/packages/generic/ibm-lab-tokenworks-plugins/literature-0.3.7/ibm-lab-literature-0.3.7.tgz"
+          "url": "https://git.ustc.edu.cn/api/v4/projects/10060/packages/generic/ibm-lab-tokenworks-plugins/0.10.0-preview.17/ibm-lab-literature-0.3.8.tgz"
         },
         {
           "id": "github",
-          "url": "https://github.com/cyx1874cyx/ibm-lab-tokenworks-plugins/releases/download/literature-v0.3.7-tokenworks/ibm-lab-literature-0.3.7.tgz"
+          "url": "https://github.com/cyx1874cyx/ibm-lab-tokenworks-plugins/releases/download/v0.10.0-preview.17-tokenworks/ibm-lab-literature-0.3.8.tgz"
         }
       ]
     },
     "reagents": {
       "package": "@ibm-lab/reagents",
-      "version": "0.2.4",
+      "version": "0.2.5",
+      "mother": {
+        "min": "0.10.0-preview.1",
+        "max": "0.11.0-0"
+      },
       "sources": [
         {
           "id": "ustc",
-          "url": "https://git.ustc.edu.cn/api/v4/projects/10060/packages/generic/ibm-lab-tokenworks-plugins/reagents-0.2.4/ibm-lab-reagents-0.2.4.tgz"
+          "url": "https://git.ustc.edu.cn/api/v4/projects/10060/packages/generic/ibm-lab-tokenworks-plugins/0.10.0-preview.17/ibm-lab-reagents-0.2.5.tgz"
         },
         {
           "id": "github",
-          "url": "https://github.com/cyx1874cyx/ibm-lab-tokenworks-plugins/releases/download/reagents-v0.2.4-tokenworks/ibm-lab-reagents-0.2.4.tgz"
+          "url": "https://github.com/cyx1874cyx/ibm-lab-tokenworks-plugins/releases/download/v0.10.0-preview.17-tokenworks/ibm-lab-reagents-0.2.5.tgz"
         }
       ]
     },
     "nmr": {
       "package": "@ibm-lab/nmr",
-      "version": "0.1.3",
+      "version": "0.1.4",
+      "mother": {
+        "min": "0.10.0-preview.1",
+        "max": "0.11.0-0"
+      },
       "sources": [
         {
           "id": "ustc",
-          "url": "https://git.ustc.edu.cn/api/v4/projects/10060/packages/generic/ibm-lab-tokenworks-plugins/nmr-0.1.3/ibm-lab-nmr-0.1.3.tgz"
+          "url": "https://git.ustc.edu.cn/api/v4/projects/10060/packages/generic/ibm-lab-tokenworks-plugins/0.10.0-preview.17/ibm-lab-nmr-0.1.4.tgz"
         },
         {
           "id": "github",
-          "url": "https://github.com/cyx1874cyx/ibm-lab-tokenworks-plugins/releases/download/nmr-v0.1.3-tokenworks/ibm-lab-nmr-0.1.3.tgz"
+          "url": "https://github.com/cyx1874cyx/ibm-lab-tokenworks-plugins/releases/download/v0.10.0-preview.17-tokenworks/ibm-lab-nmr-0.1.4.tgz"
         }
       ]
     },
     "plotting": {
       "package": "@ibm-lab/plotting",
-      "version": "0.1.24",
+      "version": "0.1.25",
       "mother": {
         "min": "0.10.0-preview.16",
         "max": "0.10.0-rc.0"
@@ -53,11 +65,11 @@
       "sources": [
         {
           "id": "ustc",
-          "url": "https://git.ustc.edu.cn/api/v4/projects/10060/packages/generic/ibm-lab-tokenworks-plugins/0.10.0-preview.16/ibm-lab-plotting-0.1.24.tgz"
+          "url": "https://git.ustc.edu.cn/api/v4/projects/10060/packages/generic/ibm-lab-tokenworks-plugins/0.10.0-preview.17/ibm-lab-plotting-0.1.25.tgz"
         },
         {
           "id": "github",
-          "url": "https://github.com/cyx1874cyx/ibm-lab-tokenworks-plugins/releases/download/v0.10.0-preview.16-tokenworks/ibm-lab-plotting-0.1.24.tgz"
+          "url": "https://github.com/cyx1874cyx/ibm-lab-tokenworks-plugins/releases/download/v0.10.0-preview.17-tokenworks/ibm-lab-plotting-0.1.25.tgz"
         }
       ]
     }
